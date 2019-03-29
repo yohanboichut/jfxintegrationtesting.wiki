@@ -1,4 +1,5 @@
-# Test of a JFx Application by Mocking the Service Layer
+# Test of a JFx Application by Mocking the Service Layer. Reuse for Integration tests.
+
 This project illustrates a way to perform **integration testing** on **GUI applications**.
 The service layer is mocked using **Easymock**. Thus, we define **use-cases** in **TestFx** by mocking the service layer. 
 Our **test suite** is organized in such a way that our **future service implementation** will 
